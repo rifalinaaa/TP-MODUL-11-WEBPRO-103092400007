@@ -1,0 +1,136 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f3f5ef;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    color: #34483b;
+}
+
+.container {
+    background: #ffffff;
+    width: 100%;
+    max-width: 450px;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(50, 70, 50, 0.08);
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.header .icon {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.header h1 {
+    font-size: 25px;
+    margin-bottom: 10px;
+    color: #355943;
+}
+
+.header p {
+    font-size: 14px;
+    color: #89958a;
+    line-height: 1.6;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #dce5dc;
+    border-radius: 10px;
+    outline: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.form-group input:focus {
+    border-color: #6d9475;
+    box-shadow: 0 0 0 3px rgba(109, 148, 117, 0.12);
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background: #527b5d;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #3e6349;
+}
+
+.result-item {
+    background: #f4f7f2;
+    padding: 17px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.result-item .label {
+    font-size: 12px;
+    color: #879487;
+    margin-bottom: 7px;
+}
+
+.result-item .value {
+    font-size: 16px;
+    font-weight: 600;
+    color: #355943;
+    overflow-wrap: anywhere;
+}
+
+.back-link {
+    display: block;
+    text-align: center;
+    margin-top: 25px;
+    color: #527b5d;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+.error {
+    color: #c0392b;
+    font-size: 13px;
+    margin-top: 6px;
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 28px 22px;
+    }
+}
